@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T08:25:17Z",
+  "_captured_run_id": "r_303070a408a44e6c82d476014c97e03e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA eleves",
+    "NOTE: Wrote eleves (1 rows, 2 columns).",
+    "NOTE: PROC PRINT data=eleves",
+    "NOTE: PROC PRINT completed: 1 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

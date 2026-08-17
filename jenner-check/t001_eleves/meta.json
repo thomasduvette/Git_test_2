@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_eleves",
+  "source_file": "Projet SAS/eleves.sas",
+  "source_blob_sha": "5c097d148327b3137fac409ceb14a396ef9114c4",
+  "source_commit": "d9af0b179487d3ba13d727aa0b5e5383d7b71a9c",
+  "notes": "DATA step body copied byte-for-byte from the repo's only SAS file; added a trailing PROC PRINT (their file has no display step) so the run produces a visible listing. No data substitution needed - the script is fully self-contained (literal assignments, no INFILE/LIBNAME). Correctly outputs exactly 1 observation (Meni/Tobias): the explicit OUTPUT statement suppresses the DATA step's automatic end-of-step output, and with no SET/INFILE/DO driving further iterations the step body runs once, so the second nom/prenom assignment (Porky/Jonny) is never written."
+}
